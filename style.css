@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #061220;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Arial Black', Arial, sans-serif;
+  touch-action: none;
+}
+canvas { display: block; cursor: crosshair; border-radius: 10px; box-shadow: 0 0 50px rgba(0,200,255,0.25); }
